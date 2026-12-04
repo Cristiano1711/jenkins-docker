@@ -1,11 +1,11 @@
-services:
+﻿services:
   jenkins:
     build: ./jenkins
-    container_name: jenkins
+    container_name: jenkins-docker
     user: root
     ports:
-      - "8080:8080"
-      - "50000:50000"
+      - "8081:8080"
+      - "50001:50000"
     volumes:
       - jenkins_home:/var/jenkins_home
       - /var/run/docker.sock:/var/run/docker.sock

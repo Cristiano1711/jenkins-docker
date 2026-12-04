@@ -4,8 +4,8 @@ Projeto: conversor de temperatura (Java 17 + Maven + JUnit 5), 2 metodos e 4 tes
 
 ## Subir o Jenkins local
     docker compose -f docker-compose.jenkins.yml up -d --build
-    docker exec jenkins cat /var/jenkins_home/secrets/initialAdminPassword
-Abra http://localhost:8080, instale os plugins sugeridos.
+    docker exec jenkins-docker cat /var/jenkins_home/secrets/initialAdminPassword
+Abra http://localhost:8081, instale os plugins sugeridos.
 
 ## Criar o job
 Novo item > Pipeline > "Pipeline script from SCM" > Git > URL do seu repo GitHub > branch `main` > Script Path `Jenkinsfile`.
