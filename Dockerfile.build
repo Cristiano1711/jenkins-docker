@@ -1,0 +1,5 @@
+# Etapa BUILD: container isolado so para compilar
+FROM maven:3.9-eclipse-temurin-17
+WORKDIR /app
+COPY app/ /app/
+CMD ["mvn", "-B", "-q", "clean", "compile"]
